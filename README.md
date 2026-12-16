@@ -117,5 +117,3 @@ Current loans are still being repaid, so their figure is not final.
 ## Author 
 Sakshi Indurkar
 [connect with me on LinkeDIn](https://www.linkedin.com/in/sakshiindurkar/)
-Sakshi Indurkar
-https://www.linkedin.com/in/sakshiindurkar/
