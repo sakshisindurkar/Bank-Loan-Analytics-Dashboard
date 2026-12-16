@@ -40,7 +40,7 @@ To help a lender track loan performance and compare good and bad loans.
 
 ![Summary page](bank_analytics_dashboard_summary.png)
 
-![Overview page](bank_loan_analytics_overview.png)
+![Overview page](bank_analytics_overview.png)
 
 ## Key Metrics (All Loans)
 | Metric | Value |
